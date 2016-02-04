@@ -8,7 +8,7 @@ Screenmap below.
 
 On this screen enter your credentials (mainly your API Keys).
 
-For sake of simplicity you can access this screen simply by using URIs of this format (1).
+For sake of simplicity you can access this screen simply by using URIs of this format (1). You can use a barcode generator and flash it if you want.
 https://api.orange.com/datavenue/v1/datavenue/v1/accounts/{accountId}?ope={ope_key}&key={api_key}
 
 ## Account Screen
