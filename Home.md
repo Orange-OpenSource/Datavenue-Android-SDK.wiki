@@ -9,7 +9,7 @@ Screenmap below.
 On this screen enter your credentials (mainly your API Keys).
 
 For sake of simplicity you can access this screen simply by using URIs of this format (1). You can use a barcode generator and flash it if you want.
-https://api.orange.com/datavenue/v1/datavenue/v1/accounts/{accountId}?ope={ope_key}&key={api_key}
+https://api.orange.com/datavenue/v1/accounts/{accountId}?ope={ope_key}&key={api_key}
 
 ## Account Screen
 
@@ -23,7 +23,7 @@ This screen basically lists your Datasources. You can add, share or delete a dat
 
 Details information on a datasource. This screen lets you change Datasource settings and access the associated streams.
 Fast access URIs 
-https://api.orange.com/datavenue/v1/datavenue/v1/datasources/{datasourceId}?ope={ope_key}&key={api_key}
+https://api.orange.com/datavenue/v1/datasources/{datasourceId}?ope={ope_key}&key={api_key}
 
 ## Streams Screen
 
@@ -33,7 +33,7 @@ Same as Datasources Screen except for Streams.
 
 Stream details with update possibility. You can access Values of the stream.
 Fast access URIs 
-https://api.orange.com/datavenue/v1/datavenue/v1/datasources/{datasourceId}/streams/{streamId}?ope={ope_key}&key={api_key}
+https://api.orange.com/datavenue/v1/datasources/{datasourceId}/streams/{streamId}?ope={ope_key}&key={api_key}
 
 ## Values
 
